@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "456134505845",
+    "project_id": "hope-app-777",
+    "storage_bucket": "hope-app-777.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:456134505845:android:2932e4c52d341f92e84f3c",
+        "android_client_info": {
+          "package_name": "com.jesushaswon.hopeapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "456134505845-ks4am9s40o2qfmtvq3q7ckj1c5qjd20o.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.jesushaswon.hopeapp",
+            "certificate_hash": "e50c8b785876a80a7294d3085bb0c3845b8fdea7"
+          }
+        },
+        {
+          "client_id": "456134505845-7cen93ogi0h57v71q5t1vbe3qlnl660f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0QRhsdyyc8tgwwMmfY6OmdxOg7vCoPTQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "456134505845-7cen93ogi0h57v71q5t1vbe3qlnl660f.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
